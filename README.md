@@ -64,7 +64,7 @@ crop-yield-prediction/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/Harsha2007-lab/crop-yield-prediction.git
+git clone https://github.com/HarshaYalamanchili/crop-yield-prediction.git
 cd crop-yield-prediction
 
 # 2. Install dependencies
@@ -91,4 +91,4 @@ The app opens at `http://localhost:8501`.
 ## Author
 
 **Harsha Vardhan Yalamanchili**, B.Tech CSE, SRM University AP
-[GitHub](https://github.com/Harsha2007-lab) · [LinkedIn](https://www.linkedin.com/in/harsha-yalamanchili31)
+[GitHub](https://github.com/HarshaYalamanchili) · [LinkedIn](https://www.linkedin.com/in/harsha-yalamanchili31)
